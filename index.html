@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brüder Coffee — Bandung</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">BRÜDER</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a href="https://wa.me/qr/5D6E4MQJYIIWG1" target="_blank" class="nav-cta">Reserve</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#menu" class="mobile-link">Menu</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#visit" class="mobile-link">Visit</a></li>
+      <li><a href="https://wa.me/qr/5D6E4MQJYIIWG1" target="_blank" class="mobile-link">Reserve</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-circle c1"></div>
+      <div class="hero-circle c2"></div>
+      <div class="hero-circle c3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Jalan Punclut No. 86 · Bandung</p>
+      <h1 class="hero-title">
+        <span class="line">Your Daily</span>
+        <span class="line italic">Coffee Stop</span>
+      </h1>
+      <p class="hero-sub">Pets Included · Open Every Day 09.00–22.00</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Lihat Menu</a>
+        <a href="#visit" class="btn-ghost">Temukan Kami</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Specialty Coffee</span><span class="dot">·</span>
+      <span>Bandung Highlands</span><span class="dot">·</span>
+      <span>Pet Friendly</span><span class="dot">·</span>
+      <span>Hidden Garden</span><span class="dot">·</span>
+      <span>Brüder Member</span><span class="dot">·</span>
+      <span>Specialty Coffee</span><span class="dot">·</span>
+      <span>Bandung Highlands</span><span class="dot">·</span>
+      <span>Pet Friendly</span><span class="dot">·</span>
+      <span>Hidden Garden</span><span class="dot">·</span>
+      <span>Brüder Member</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-img-frame">
+          <div class="about-img-inner">
+            <div class="about-decoration">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="150" cy="150" r="120" stroke="var(--gold)" stroke-width="1" stroke-dasharray="6 6"
+                  opacity="0.4" />
+                <circle cx="150" cy="150" r="80" stroke="var(--gold)" stroke-width="1" opacity="0.2" />
+                <text x="150" y="145" text-anchor="middle" fill="var(--gold)" font-family="Cormorant Garamond"
+                  font-size="22" opacity="0.7">BRÜDER</text>
+                <text x="150" y="170" text-anchor="middle" fill="var(--gold)" font-family="Jost" font-size="9"
+                  letter-spacing="4" opacity="0.5">COFFEE</text>
+              </svg>
+            </div>
+            <div class="float-badge">
+              <span class="badge-year">Est.</span>
+              <span class="badge-num">2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stat-row">
+          <div class="about-stat">
+            <span class="stat-n">1.6K+</span>
+            <span class="stat-l">Followers</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-n">118</span>
+            <span class="stat-l">Posts</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-n">7 days</span>
+            <span class="stat-l">Open</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">A Hidden Gem<br /><em>in the Hills</em></h2>
+        <p class="about-body">
+          Brüder Coffee lahir dari kecintaan pada kopi yang sederhana namun bermakna. Tersembunyi di antara pepohonan
+          hijau Pagerwangi, kami hadir sebagai tempat pelarian harian dari rutinitas kota.
+        </p>
+        <p class="about-body">
+          Nikmati suasana garden yang asri, kopi berkualitas, dan teman berbulu yang menyambut Anda setiap hari. Tempat
+          di mana waktu terasa lebih lambat — seperti seharusnya.
+        </p>
+        <div class="about-tags">
+          <span class="tag">☕ Specialty Coffee</span>
+          <span class="tag">🌿 Garden Seating</span>
+          <span class="tag">🐾 Pet Friendly</span>
+          <span class="tag">🌄 Bandung View</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="menu-section" id="menu">
+    <div class="menu-header">
+      <p class="section-label light">What We Serve</p>
+      <h2 class="section-title light">Our Menu</h2>
+      <p class="menu-sub">Dari espresso classics hingga pilihan non-kopi yang menyegarkan.</p>
+    </div>
+
+    <div class="menu-tabs" id="menuTabs">
+      <button class="tab active" data-tab="coffee">Coffee</button>
+      <button class="tab" data-tab="noncoffee">Non-Coffee</button>
+      <button class="tab" data-tab="food">Food</button>
+    </div>
+
+    <div class="menu-content">
+      <!-- COFFEE -->
+      <div class="menu-panel active" id="tab-coffee">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-icon">☕</div>
+            <div class="menu-info">
+              <h4>Espresso</h4>
+              <p>Single origin, bold & clean</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🥛</div>
+            <div class="menu-info">
+              <h4>Flat White</h4>
+              <p>Double ristretto with silky milk</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🧊</div>
+            <div class="menu-info">
+              <h4>Cold Brew</h4>
+              <p>12-hour slow steeped</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🌊</div>
+            <div class="menu-info">
+              <h4>Pour Over</h4>
+              <p>Manual brew, single origin</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🍦</div>
+            <div class="menu-info">
+              <h4>Affogato</h4>
+              <p>Espresso over vanilla gelato</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🫧</div>
+            <div class="menu-info">
+              <h4>Cappuccino</h4>
+              <p>Velvety foam, perfect ratio</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-cta-wrap">
+          <a href="https://ugc.production.linktr.ee/e590c727-15cc-42f6-a257-1f23a7062f77_Menu-Bruder-2.0--2-.pdf"
+            target="_blank" class="btn-primary">
+            Lihat Full Menu (PDF)
+          </a>
+        </div>
+      </div>
+
+      <!-- NON-COFFEE -->
+      <div class="menu-panel" id="tab-noncoffee">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-icon">🍵</div>
+            <div class="menu-info">
+              <h4>Matcha Latte</h4>
+              <p>Ceremonial grade matcha</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🍫</div>
+            <div class="menu-info">
+              <h4>Dark Chocolate</h4>
+              <p>Rich & indulgent cocoa</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🌸</div>
+            <div class="menu-info">
+              <h4>Butterfly Pea</h4>
+              <p>Color-changing floral brew</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🍋</div>
+            <div class="menu-info">
+              <h4>Lemon Tea</h4>
+              <p>Freshly brewed & zesty</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-cta-wrap">
+          <a href="https://ugc.production.linktr.ee/e590c727-15cc-42f6-a257-1f23a7062f77_Menu-Bruder-2.0--2-.pdf"
+            target="_blank" class="btn-primary">
+            Lihat Full Menu (PDF)
+          </a>
+        </div>
+      </div>
+
+      <!-- FOOD -->
+      <div class="menu-panel" id="tab-food">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-icon">🍞</div>
+            <div class="menu-info">
+              <h4>Toast Series</h4>
+              <p>Thick-cut artisan bread</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🍳</div>
+            <div class="menu-info">
+              <h4>Brunch Plate</h4>
+              <p>Nasi & lauk pilihan harian</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🍰</div>
+            <div class="menu-info">
+              <h4>Dessert Cake</h4>
+              <p>Homemade daily bakes</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-icon">🥗</div>
+            <div class="menu-info">
+              <h4>Light Bites</h4>
+              <p>Snacks & sharing plates</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-cta-wrap">
+          <a href="https://ugc.production.linktr.ee/e590c727-15cc-42f6-a257-1f23a7062f77_Menu-Bruder-2.0--2-.pdf"
+            target="_blank" class="btn-primary">
+            Lihat Full Menu (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="gallery-header">
+      <p class="section-label">Atmosphere</p>
+      <h2 class="section-title">The Garden</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-tall" style="background-color:#4a5240">
+        <div class="gi-overlay">
+          <span>Outdoor Garden</span>
+        </div>
+        <div class="gi-visual garden-1">
+          <img src="cozy1.jpg" alt="Outdoor Garden">
+        </div>
+      </div>
+      <div class="gallery-item" style="background-color:#3a3020">
+        <div class="gi-overlay">
+          <span>Coffee & Food</span>
+        </div>
+        <div class="gi-visual garden-2">
+          <img src="cozy2.jpg" alt="Coffee & Food">
+        </div>
+      </div>
+      <div class="gallery-item" style="background-color:#2d3a2a">
+        <div class="gi-overlay">
+          <span>Hidden Spot</span>
+        </div>
+        <div class="gi-visual garden-3">
+          <img src="cozy3.jpg" alt="Hidden Spot">
+        </div>
+      </div>
+      <div class="gallery-item gi-wide" style="background-color:#3d4535">
+        <div class="gi-overlay">
+          <span>Gazebo Seating</span>
+        </div>
+        <div class="gi-visual garden-4">
+          <img src="cozy4.jpg" alt="Gazebo Seating">
+        </div>
+      </div>
+      <div class="gallery-item" style="background-color:#2a3020">
+        <div class="gi-overlay">
+          <span>Coffee Craft</span>
+        </div>
+        <div class="gi-visual garden-5"></div>
+      </div>
+    </div>
+    <div class="gallery-ig">
+      <p>Ikuti perjalanan kami di Instagram</p>
+      <a href="https://instagram.com/brdr.coffee" target="_blank" class="ig-link">@brdr.coffee →</a>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section class="member-section">
+    <div class="member-inner">
+      <div class="member-text">
+        <p class="section-label light">Exclusive</p>
+        <h2 class="section-title light">Brüder Member</h2>
+        <p class="member-body">
+          Bergabunglah dengan komunitas Brüder Member dan nikmati berbagai keuntungan eksklusif — dari diskon spesial
+          hingga akses event privat.
+        </p>
+        <a href="https://wa.me/qr/5D6E4MQJYIIWG1" target="_blank" class="btn-gold">Daftar Sekarang</a>
+      </div>
+      <div class="member-card-wrap">
+        <div class="member-card">
+          <div class="mc-top">
+            <span class="mc-label">MEMBER CARD</span>
+            <svg width="40" height="40" viewBox="0 0 40 40">
+              <circle cx="20" cy="20" r="18" stroke="var(--gold)" stroke-width="1.5" fill="none" /><text x="20" y="26"
+                text-anchor="middle" fill="var(--gold)" font-family="Cormorant Garamond" font-size="13">B</text>
+            </svg>
+          </div>
+          <div class="mc-mid">
+            <div class="mc-dots">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="mc-bot">
+            <div>
+              <p class="mc-name">BRÜDER MEMBER</p>
+              <p class="mc-sub">Pagerwangi, Bandung</p>
+            </div>
+            <span class="mc-badge">AKTIF</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / CONTACT -->
+  <section class="visit-section" id="visit">
+    <div class="visit-grid">
+      <div class="visit-info">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Kunjungi Kami</h2>
+        <div class="visit-details">
+          <div class="visit-item">
+            <div class="vi-icon">📍</div>
+            <div>
+              <strong>Alamat</strong>
+              <p>Jalan Punclut No. 86, Pagerwangi<br />Bandung, Jawa Barat 40391</p>
+            </div>
+          </div>
+          <div class="visit-item">
+            <div class="vi-icon">🕐</div>
+            <div>
+              <strong>Jam Buka</strong>
+              <p>Setiap Hari<br />09.00 – 22.00 WIB</p>
+            </div>
+          </div>
+          <div class="visit-item">
+            <div class="vi-icon">📱</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/qr/5D6E4MQJYIIWG1" target="_blank">Chat Kami →</a></p>
+            </div>
+          </div>
+          <div class="visit-item">
+            <div class="vi-icon">📸</div>
+            <div>
+              <strong>Instagram</strong>
+              <p><a href="https://instagram.com/brdr.coffee" target="_blank">@brdr.coffee →</a></p>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/qr/5D6E4MQJYIIWG1" target="_blank" class="btn-primary wa-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Chat via WhatsApp
+        </a>
+      </div>
+      <div class="visit-map">
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.354309318495!2d107.61892239999999!3d-6.8480615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e71043342b7b%3A0xcd4f0a5e183759d0!2sBr%C3%BCder%20Coffee!5e0!3m2!1sen!2sid!4v1774506952140!5m2!1sen!2sid"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">BRÜDER</div>
+        <p>Your daily coffee stop, pets included.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/brdr.coffee" target="_blank">Instagram</a>
+        <a href="https://wa.me/qr/5D6E4MQJYIIWG1" target="_blank">WhatsApp</a>
+        <a href="https://linktr.ee/brudercoffee" target="_blank">Linktree</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Brüder Coffee · Pagerwangi, Bandung</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
